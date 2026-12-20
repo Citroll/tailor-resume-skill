@@ -1,0 +1,15 @@
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Packaged skill (build with the command in README)
+*.zip
+
+# Your own data: keep personal libraries and resumes out of the public repo
+master-library.md
+*_Resume*.pdf
+*_Resume*.tex
